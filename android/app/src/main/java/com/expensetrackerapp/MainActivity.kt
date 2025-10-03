@@ -1,4 +1,4 @@
-package com.expensetrackerapp
+npx react-native run-androidadb devicespackage com.expensetrackerapp
 
 import com.facebook.react.ReactActivity
 import com.facebook.react.ReactActivityDelegate
